@@ -8074,6 +8074,104 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &837142391
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3464.0312
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3464.0312
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3464.0312
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.69
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 33.74
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      propertyPath: m_Name
+      value: Crate (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 837142393}
+  m_SourcePrefab: {fileID: 100100000, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+--- !u!1 &837142392 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e1983f7f80126944ac8ddeec1647625, type: 3}
+  m_PrefabInstance: {fileID: 837142391}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &837142393
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 837142392}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0016023101, y: 0.0016024405, z: 0.0016023149}
+  m_Center: {x: -0.0000000043364703, y: 0.00000012051893, z: 0.00078139675}
 --- !u!4 &840198510 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4542406491705828595, guid: dc6fa4a06f37e5a48934e4396cba32cb, type: 3}
@@ -19143,4 +19241,5 @@ SceneRoots:
   - {fileID: 1583740396}
   - {fileID: 1100134494}
   - {fileID: 1815993420}
+  - {fileID: 837142391}
   - {fileID: 115087560}
